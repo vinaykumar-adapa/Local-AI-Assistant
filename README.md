@@ -23,3 +23,7 @@ Instead of launching in a generic web browser tab, the application embeds a loca
 1. **Ensure Ollama is installed** and running in the background with the target model:
    ```bash
    ollama run llama3.2
+
+   next some own features are going to add
+   like separate window to ask about user
+   
